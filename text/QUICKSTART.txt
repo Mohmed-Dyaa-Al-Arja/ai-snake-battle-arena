@@ -1,0 +1,326 @@
+================================================================================
+                   AI SNAKE BATTLE ARENA - QUICK START GUIDE
+================================================================================
+
+GAME OVERVIEW:
+  Advanced AI Snake Battle game with 10 different AI algorithms, multiple 
+  difficulty levels, and flexible game modes.
+
+================================================================================
+HOW TO RUN THE GAME:
+================================================================================
+
+Option 1 (Recommended):
+  - Double-click: LAUNCH.bat
+  - This will automatically check, install dependencies, and start the game
+
+Option 2 (Manual):
+  - Open Command Prompt
+  - Navigate to the game folder
+  - Type: python main.py
+
+================================================================================
+GAME MODES:
+================================================================================
+
+1. AI vs AI
+   - Watch two AI snakes battle each other
+   - Choose different algorithms for each snake
+   - Great for testing and comparing AI strategies
+
+2. Human vs AI
+   - You control one snake (green)
+   - AI controls the other snake (purple)
+   - Test your skills against AI
+
+3. Human vs Human
+   - Local multiplayer
+   - Player 1: Arrow Keys / WASD
+   - Player 2: I, K, J, L keys
+
+================================================================================
+AI ALGORITHMS (Choose from):
+================================================================================
+
+Search Algorithms:
+  - BFS (Breadth-First Search)
+  - DFS (Depth-First Search)
+  - A* Search (Recommended)
+  - UCS (Uniform Cost Search)
+  - Greedy Best-First
+
+Game Theory:
+  - Minimax Algorithm
+  - Alpha-Beta Pruning
+
+Optimization:
+  - Hill Climbing
+  - Gradient-Based Movement
+
+Strategy:
+  - Custom Strategy (Balanced approach)
+
+================================================================================
+DIFFICULTY LEVELS (for AI):
+================================================================================
+
+Easy (1):
+  - Shallow search depth
+  - Quick decisions
+  - Easy to beat
+
+Medium (2):
+  - Balanced search
+  - Good challenge
+  - Recommended
+
+Hard (3):
+  - Deep search
+  - Very challenging
+  - Hard to beat
+
+Extreme (4):
+  - Maximum search depth
+  - Expert AI
+  - Nearly impossible to beat
+
+================================================================================
+THINKING STYLES (AI behavior):
+================================================================================
+
+Aggressive:
+  - Rushes towards fruits
+  - Competes aggressively
+  - High-risk, high-reward
+
+Defensive:
+  - Avoids opponent at all costs
+  - Safer approach
+  - Longer survival time
+
+Balanced:
+  - Mix of offense and defense
+  - Default choice
+  - Recommended
+
+Cautious:
+  - Looks ahead for danger
+  - Very safe
+  - Good for tight spaces
+
+================================================================================
+GAME CONTROLS:
+================================================================================
+
+Player 1 (Green Snake):
+  UP:    Arrow Up or W
+  DOWN:  Arrow Down or S
+  LEFT:  Arrow Left or A
+  RIGHT: Arrow Right or D
+
+Player 2 (Purple Snake):
+  UP:    I
+  DOWN:  K
+  LEFT:  J
+  RIGHT: L
+
+General:
+  SPACE: Pause / Resume
+  R:     Restart Match
+  ESC:   Return to Menu
+
+================================================================================
+ADVANCED SETTINGS (Before Starting):
+================================================================================
+
+Map Size:
+  - Width: 8-50 (default 30)
+  - Height: 8-50 (default 30)
+  - Smaller maps = faster games
+  - Larger maps = more strategic
+
+Game Speed:
+  - Range: 1-25 (default 10)
+  - 1-5: Slow (for analysis)
+  - 6-10: Normal
+  - 11-15: Fast
+  - 16-25: Very Fast
+
+Controllable:
+  - [CONTROLLABLE]: Human player controls the snake
+  - [NOT CONTROLLABLE]: AI takes over (weak AI)
+
+================================================================================
+WHAT TO DO IF GAME DOESN'T START:
+================================================================================
+
+1. Make sure Python 3.12+ is installed:
+   - Download from: https://www.python.org/downloads/
+
+2. Install dependencies manually:
+   - Open Command Prompt in the game folder
+   - Type: pip install -r requirements.txt
+
+3. Run the game:
+   - Type: python main.py
+
+4. If still not working:
+   - Check that PyQt6, NumPy, and SciPy are installed
+   - Try: pip install --upgrade PyQt6 numpy scipy
+
+================================================================================
+PROJECT STRUCTURE:
+================================================================================
+
+snake/
+  ├── LAUNCH.bat         ← Double-click to start the game
+  ├── main.py            → Entry point
+  ├── game.py            → Game logic
+  ├── algorithms.py      → AI algorithms
+  ├── gui.py             → Game interface
+  ├── requirements.txt   → Python dependencies
+  └── README.md          → Detailed documentation
+
+================================================================================
+GAME RULES:
+================================================================================
+
+Winning Conditions:
+  - Last snake alive wins
+  - Highest score bonus
+  - Longest survival time bonus
+
+Losing Conditions:
+  - Hit the wall
+  - Hit your own body
+  - Hit opponent's body
+
+Scoring:
+  - Each fruit eaten: +10 points
+  - Longer snake: survival advantage
+
+================================================================================
+TIPS & TRICKS:
+================================================================================
+
+For Playing Against AI:
+  1. Control the center of the map
+  2. Build walls with your body
+  3. Trap the opponent
+  4. Watch for AI patterns
+  5. Don't rush - be patient
+
+For Choosing AI:
+  1. A* is generally the best
+  2. Alpha-Beta is strong for harder difficulty
+  3. Custom is balanced
+  4. Greedy is fast but not smart
+  5. Mix algorithms to see different strategies
+
+Adjusting Difficulty:
+  1. Start with Easy + Greedy
+  2. Move to Medium + A*
+  3. Try Hard + Alpha-Beta
+  4. Challenge yourself with Extreme
+
+================================================================================
+SYSTEM REQUIREMENTS:
+================================================================================
+
+Minimum:
+  - Windows 7 or later
+  - Python 3.12+
+  - 512MB RAM
+  - 100MB disk space
+
+Recommended:
+  - Windows 10/11
+  - Python 3.12+
+  - 2GB RAM
+  - 200MB disk space
+
+Performance:
+  - 60+ FPS on modern systems
+  - Smooth gameplay on 30x30 map
+  - Can handle up to 50x50 maps
+
+================================================================================
+FILE DESCRIPTIONS:
+================================================================================
+
+LAUNCH.bat
+  - Master launcher script
+  - Checks for Python and dependencies
+  - Automatically installs missing packages
+  - Starts the game
+
+main.py (202 bytes)
+  - Entry point only
+  - Imports and runs gui.py
+
+game.py (11.7 KB)
+  - Game engine
+  - Snake movement and collision
+  - Fruit spawning
+  - Score tracking
+
+algorithms.py (24.2 KB)
+  - 10 AI algorithms
+  - Pathfinding and decision making
+  - Difficulty and thinking style modifiers
+
+gui.py (37.9 KB)
+  - PyQt6 interface
+  - Menus and settings
+  - Game rendering
+  - HUD display
+
+requirements.txt
+  - Python package dependencies
+  - PyQt6, NumPy, SciPy
+
+================================================================================
+FREQUENTLY ASKED QUESTIONS:
+================================================================================
+
+Q: The game won't start
+A: Make sure Python is installed and in PATH. Run install_and_run.bat
+
+Q: How do I change the AI difficulty?
+A: In the Advanced Settings before starting, change the Difficulty slider
+
+Q: Can I play with a friend?
+A: Yes! Choose "Human vs Human" mode
+
+Q: Which AI algorithm is best?
+A: A* is generally best. Try different ones to compare!
+
+Q: The game is too slow
+A: Reduce map size or use faster algorithms like Greedy
+
+Q: The game is too easy
+A: Increase difficulty or use Extreme + Alpha-Beta
+
+Q: Can I save games?
+A: Not yet, but you can watch AI vs AI matches repeatedly
+
+Q: Why is Python needed?
+A: The game is written in Python for easy customization and cross-platform support
+
+Q: Can I modify the game?
+A: Yes! The code is well-documented and easy to edit
+
+================================================================================
+CONTACT & SUPPORT:
+================================================================================
+
+For detailed documentation, see: README.md
+For advanced settings guide, see: CONFIGURATION_GUIDE.txt
+For full feature list, see: FEATURES.txt
+
+================================================================================
+
+                         ENJOY THE GAME!
+                   Good luck defeating the AI! 🐍
+
+================================================================================

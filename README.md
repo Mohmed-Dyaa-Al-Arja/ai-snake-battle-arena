@@ -68,7 +68,7 @@ Implemented in [algorithms.py](algorithms.py) and selectable from the GUI:
 - **GUI**: PyQt6
 - **AI / algorithms**: implemented using Python standard library data structures (heapq, deque, etc.)
 
-Note: `numpy` and `scipy` are listed in [text/requirements.txt](text/requirements.txt) and checked by the Windows launcher, but the current Python source code does not import them directly.
+Note: `numpy` and `scipy` are listed in [requirements.txt](requirements.txt) (and checked by the Windows launcher), but the current Python source code does not import them directly.
 
 ## Installation
 
@@ -83,7 +83,7 @@ Alternative launchers (wrappers) are provided: [run.bat](run.bat), [start.bat](s
 ### Option B (manual)
 
 ```bash
-pip install -r text/requirements.txt
+pip install -r requirements.txt
 python main.py
 ```
 

@@ -132,24 +132,6 @@ During the match:
    └─ requirements.txt
 ```
 
-## Screenshots
-
-Add screenshots/GIFs after you run the game (recommended):
-- Main menu
-- Game mode selection
-- Advanced settings tabs
-- In-game HUD
-- Game over screen
-
-## Known limitations
-
-- **Speed slider / game speed**: the GUI updates the `game_speed` value, but the current game loop runs on a fixed timer interval in the GUI.
-- Some documents in `text/` describe features or behavior at a high level; the authoritative source is the code in [game.py](game.py), [algorithms.py](algorithms.py), and [gui.py](gui.py).
-
-## Author
-
-- Mohmed-Dyaa-Al-Arja (GitHub)
-
 ## License
 
 This project is released under the MIT License. See [LICENSE](LICENSE).
